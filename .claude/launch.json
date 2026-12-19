@@ -1,0 +1,33 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "claudia-code",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 8766
+    },
+    {
+      "name": "claudia-test",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "start:test"
+      ],
+      "port": 8767
+    },
+    {
+      "name": "mock-api",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-I",
+        "testing/mock_server.py",
+        "8765"
+      ],
+      "port": 8765
+    }
+  ]
+}
